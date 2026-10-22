@@ -14,7 +14,7 @@
 ## Pregunta 3. ¿Qué es un contenedor en Docker?
 ### Es un paquete o entorno aislado que tiene todo lo necesario para ejecutar una aplicación o un servicio específico correctamente incluyendo todas las bibliotecas, elementos gráficos como iconos o componentes de la interfaz de usuario, herramientas del sistema y todas sus dependencias que se necesitan para funcionar exactamente de la misma manera en cualquier computadora o servidor donde se abra. Esto también permite ejecutar aplicaciones sin la necesidad de instalar un sistema operativo completo para cada una.
 
-## Pregunta 3. ¿En que situaciones se utiliza Docker?
+## Pregunta 4. ¿En que situaciones se utiliza Docker?
 ### Cuando se necesiten hacer pruebas de software, probando los programas en entornos separados sin tener que modificar directamente la configuración principal del computador. También al momento de trabajar en equipo pues permite que se trabaje y utilice un entorno similar reduciendo problemas de compatibilidad, así permitiendo el desarrollo, y la ejecución de programas en diferentes maquinas físicas. 
 <p align="center">
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/e563e7af-d283-4c56-9667-87d7cc8adad7" />
